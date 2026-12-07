@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/
+backup-*/
+__pycache__/
+*.pyc
+*.png
+refs/

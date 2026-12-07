@@ -1,0 +1,6 @@
+trio
+pyserial
+cryptography
+pycryptodome
+python-netlink==0.0.15
+esptool
